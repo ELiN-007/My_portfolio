@@ -64,6 +64,14 @@ const About: React.FC<AboutProps> = ({ isDark, data }) => {
         boxSizing: 'border-box',
       }}
     >
+      <style>{`
+        @media (max-width: 767px) {
+          .about-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 40px !important; }
+        }
+        @media (max-width: 480px) {
+          .about-highlights, .about-bring-grid { grid-template-columns: minmax(0, 1fr) !important; }
+        }
+      `}</style>
       <div style={{ maxWidth: 1100, margin: '0 auto' }}>
         {/* Two-column layout */}
         <div
@@ -73,6 +81,7 @@ const About: React.FC<AboutProps> = ({ isDark, data }) => {
             gap: 64,
             alignItems: 'center',
           }}
+          className="about-grid"
         >
           {/* ── LEFT COLUMN ── */}
           <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
@@ -180,6 +189,7 @@ const About: React.FC<AboutProps> = ({ isDark, data }) => {
                 gap: 12,
                 margin: '24px 0',
               }}
+              className="about-highlights"
             >
               {highlightCards.map((card) => (
                 <div
@@ -249,7 +259,7 @@ const About: React.FC<AboutProps> = ({ isDark, data }) => {
               >
                 What I Bring
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 16px' }}>
+              <div className="about-bring-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 16px' }}>
                 {whatIBring.map((item) => (
                   <div
                     key={item}
