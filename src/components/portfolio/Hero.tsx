@@ -344,6 +344,13 @@ const Hero: React.FC<HeroProps> = ({ isDark, data, stats }) => {
         @media (min-width: 900px) {
           .hero-grid { grid-template-columns: 1fr 1fr !important; }
         }
+        @media (max-width: 480px) {
+          .hero-stats-row { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem !important; }
+          .hero-stat-card { min-width: 0 !important; padding: 0.75rem 0.4rem !important; }
+          .hero-stat-value { font-size: clamp(1rem, 4.5vw, 1.25rem) !important; overflow-wrap: anywhere; }
+          .hero-stat-label { font-size: 0.65rem !important; }
+          .hero-stat-card:last-child { grid-column: 1 / -1; width: calc(50% - 0.25rem); justify-self: center; }
+        }
       `}</style>
 
       <section id="home" style={sectionStyle}>
@@ -410,11 +417,11 @@ const Hero: React.FC<HeroProps> = ({ isDark, data, stats }) => {
             </div>
 
             {/* Stats */}
-            <div style={statsRowStyle}>
+            <div style={statsRowStyle} className="hero-stats-row">
               {stats.map((s) => (
-                <div key={s.label} style={statCardStyle}>
-                  <div style={statValueStyle}>{s.value}</div>
-                  <div style={statLabelStyle}>{s.label}</div>
+                <div key={s.label} style={statCardStyle} className="hero-stat-card">
+                  <div style={statValueStyle} className="hero-stat-value">{s.value}</div>
+                  <div style={statLabelStyle} className="hero-stat-label">{s.label}</div>
                 </div>
               ))}
             </div>
