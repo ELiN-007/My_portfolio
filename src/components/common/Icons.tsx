@@ -250,6 +250,29 @@ export const DownloadIcon: React.FC<IconProps> = ({ size = 18, className = '' })
   </svg>
 );
 
+export const JavaScriptIcon: React.FC<IconProps> = ({ size = 20, className = '' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className}>
+    <rect width="20" height="20" x="2" y="2" rx="4" fill="#F7DF1E" />
+    <path d="M10.5 16.2c0 1.2-.7 1.8-1.8 1.8-.9 0-1.5-.4-1.8-1l1-.6c.2.4.4.6.8.6.4 0 .6-.2.6-.8v-4.2h1.2v4.2zm4.8.2c0 1.1-.9 1.6-2.2 1.6-1.1 0-1.9-.5-2.3-1.3l1-.6c.3.5.7.8 1.3.8.6 0 .9-.3.9-.6 0-.4-.3-.6-1-.9l-.4-.2c-1-.4-1.6-1-1.6-2 0-1 .8-1.7 2-1.7.9 0 1.6.3 2 1.1l-1 .6c-.2-.4-.5-.6-1-.6-.4 0-.7.2-.7.6 0 .4.3.6.9.8l.4.2c1.1.5 1.7 1 1.7 2.2z" fill="#000" />
+  </svg>
+);
+
+export const NodeJsIcon: React.FC<IconProps> = ({ size = 20, className = '' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className}>
+    <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#339933" fillOpacity="0.18" stroke="#339933" strokeWidth="1.8" strokeLinejoin="round" />
+    <path d="M12 7.5v9M8.5 9.5l7 5M15.5 9.5l-7 5" stroke="#339933" strokeWidth="1.6" strokeLinecap="round" />
+  </svg>
+);
+
+export const ReactIcon: React.FC<IconProps> = ({ size = 20, className = '' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className}>
+    <circle cx="12" cy="12" r="2.2" fill="#61DAFB" />
+    <ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#61DAFB" strokeWidth="1.4" />
+    <ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#61DAFB" strokeWidth="1.4" transform="rotate(60 12 12)" />
+    <ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#61DAFB" strokeWidth="1.4" transform="rotate(120 12 12)" />
+  </svg>
+);
+
 export const DynamicIcon: React.FC<{ name: string; size?: number; className?: string }> = ({ name, size = 20, className = '' }) => {
   switch (name) {
     case 'code':

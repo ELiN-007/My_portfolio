@@ -1,5 +1,13 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { SunIcon, MoonIcon, MenuIcon, XIcon } from '../common/Icons';
+import {
+  SunIcon,
+  MoonIcon,
+  MenuIcon,
+  XIcon,
+  JavaScriptIcon,
+  NodeJsIcon,
+  ReactIcon,
+} from '../common/Icons';
 
 interface NavbarProps {
   isDark: boolean;
@@ -176,11 +184,31 @@ const Navbar: React.FC<NavbarProps> = ({ isDark, onToggle }) => {
   return (
     <nav style={navStyle}>
       <div style={innerStyle}>
-        {/* Logo */}
-        <a href="#home" style={logoWrapStyle}>
-          <div style={monogramStyle}>YF</div>
-          <span style={nameStyle}>Ya Fa Elin</span>
-        </a>
+        {/* Logo + Tech Stack */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+          <a href="#home" style={logoWrapStyle}>
+            <div style={monogramStyle}>YF</div>
+            <span style={nameStyle}>Ya Fa Elin</span>
+          </a>
+          <a
+            href="#skills"
+            title="JavaScript, Node.js & React"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '4px 8px',
+              borderRadius: '999px',
+              background: isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.04)',
+              border: '1px solid var(--border-color)',
+              textDecoration: 'none',
+            }}
+          >
+            <JavaScriptIcon size={15} />
+            <NodeJsIcon size={15} />
+            <ReactIcon size={15} />
+          </a>
+        </div>
 
         {/* Desktop Nav */}
         <div
