@@ -44,14 +44,27 @@ function App() {
     }
   `;
 
+  const baseStyles = `
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+  `;
+
   return (
     <>
-      <style>{isDark ? darkVars : lightVars}</style>
+      <style>{baseStyles + (isDark ? darkVars : lightVars)}</style>
       <div
         style={{
           backgroundColor: 'var(--bg-primary)',
           color: 'var(--text-primary)',
           minHeight: '100vh',
+          overflowX: 'hidden',
           transition: 'background-color 0.3s, color 0.3s',
         }}
       >

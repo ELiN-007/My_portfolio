@@ -84,8 +84,8 @@ const Projects: React.FC<ProjectsProps> = ({ isDark, projects }) => {
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',
-          gap: '28px',
+          gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 290px), 1fr))',
+          gap: '24px',
           maxWidth: '1200px',
           margin: '0 auto',
         }}
