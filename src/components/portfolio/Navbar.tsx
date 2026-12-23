@@ -5,10 +5,8 @@ import {
   MoonIcon,
   MenuIcon,
   XIcon,
-  JavaScriptIcon,
-  NodeJsIcon,
-  ReactIcon,
 } from '../common/Icons';
+import { CORE_TECH_LOGOS, TechLogoImg } from '../common/TechLogos';
 
 interface NavbarProps {
   isDark: boolean;
@@ -193,21 +191,29 @@ const Navbar: React.FC<NavbarProps> = ({ isDark, onToggle }) => {
           </a>
           <a
             href="#skills"
-            title="JavaScript, Node.js & React"
+            title="HTML, CSS, JavaScript, Node.js, Express.js & React.js"
+            className="navbar-tech-logos"
             style={{
               display: 'inline-flex',
               alignItems: 'center',
               gap: '6px',
-              padding: '4px 8px',
+              padding: '4px 10px',
               borderRadius: '999px',
               background: isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.04)',
               border: '1px solid var(--border-color)',
               textDecoration: 'none',
             }}
           >
-            <JavaScriptIcon size={15} />
-            <NodeJsIcon size={15} />
-            <ReactIcon size={15} />
+            {CORE_TECH_LOGOS.map((tech) => (
+              <TechLogoImg
+                key={tech.name}
+                name={tech.name}
+                file={tech.file}
+                size={15}
+                isDark={isDark}
+                invertInDark={tech.invertInDark}
+              />
+            ))}
           </a>
         </div>
 

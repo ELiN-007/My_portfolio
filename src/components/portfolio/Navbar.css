@@ -17,6 +17,9 @@
   .navbar-hire-btn {
     display: none !important;
   }
+  .navbar-tech-logos {
+    display: none !important;
+  }
 }
 
 .navbar-desktop-links a:hover {

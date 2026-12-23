@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { PortfolioData, SkillItem } from '../../types/portfolio';
 import { DynamicIcon } from '../common/Icons';
+import { CORE_TECH_LOGOS, TechLogoImg } from '../common/TechLogos';
 import './Skills.css';
 import { StarIcon } from '../common/Icons';
 
@@ -89,6 +90,44 @@ const Skills: React.FC<SkillsProps> = ({ isDark, skills }) => {
           <p style={{ color: textSecondary, fontSize: 15, maxWidth: 520, margin: '0 auto' }}>
             Technologies and tools from my studies and practical experience.
           </p>
+        </div>
+
+        {/* Core Tech Logos */}
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            justifyContent: 'center',
+            gap: 14,
+            marginBottom: 36,
+          }}
+        >
+          {CORE_TECH_LOGOS.map((tech) => (
+            <div
+              key={tech.name}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 8,
+                padding: '8px 16px',
+                borderRadius: 12,
+                background: 'var(--bg-card)',
+                border: '1px solid var(--border-color)',
+                color: textPrimary,
+                fontSize: 13,
+                fontWeight: 600,
+              }}
+            >
+              <TechLogoImg
+                name={tech.name}
+                file={tech.file}
+                size={22}
+                isDark={isDark}
+                invertInDark={tech.invertInDark}
+              />
+              <span>{tech.name}</span>
+            </div>
+          ))}
         </div>
 
         {/* Filter tabs */}

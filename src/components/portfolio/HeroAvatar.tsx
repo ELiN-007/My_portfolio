@@ -1,5 +1,5 @@
 import React from 'react';
-import { JavaScriptIcon, NodeJsIcon, ReactIcon } from '../common/Icons';
+import { TechLogoImg } from '../common/TechLogos';
 
 interface HeroAvatarProps {
   isDark: boolean;
@@ -10,9 +10,9 @@ const HeroAvatar: React.FC<HeroAvatarProps> = ({ isDark, name }) => {
   const accent = 'linear-gradient(135deg, #6366f1 0%, #06b6d4 100%)';
 
   const skillChips = [
-    { label: 'JavaScript', icon: <JavaScriptIcon size={16} /> },
-    { label: 'Node.js', icon: <NodeJsIcon size={16} /> },
-    { label: 'React', icon: <ReactIcon size={16} /> },
+    { label: 'JavaScript', file: 'javascript.svg', invertInDark: false },
+    { label: 'Node.js', file: 'nodejs.svg', invertInDark: false },
+    { label: 'React.js', file: 'react.svg', invertInDark: false },
   ];
 
   const rightColStyle: React.CSSProperties = {
@@ -131,7 +131,13 @@ const HeroAvatar: React.FC<HeroAvatarProps> = ({ isDark, name }) => {
                 animationDelay: `${i * 0.4}s`,
               }}
             >
-              {chip.icon}
+              <TechLogoImg
+                name={chip.label}
+                file={chip.file}
+                size={16}
+                isDark={isDark}
+                invertInDark={chip.invertInDark}
+              />
               <span>{chip.label}</span>
             </div>
           ))}
