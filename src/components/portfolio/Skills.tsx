@@ -170,12 +170,15 @@ const Skills: React.FC<SkillsProps> = ({ isDark, skills }) => {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 240px), 1fr))',
             gap: 20,
           }}
         >
           {filtered.map((skill, idx) => {
             const catColor = CATEGORY_COLORS[skill.category] ?? { bg: `${accent}20`, text: accent };
+            const logoMatch = CORE_TECH_LOGOS.find(
+              (t) => t.name.toLowerCase() === skill.name.toLowerCase()
+            );
             return (
               <div
                 key={skill.name}
@@ -220,7 +223,17 @@ const Skills: React.FC<SkillsProps> = ({ isDark, skills }) => {
                       flexShrink: 0,
                     }}
                   >
-                    <DynamicIcon name={skill.icon} size={22} />
+                    {logoMatch ? (
+                      <TechLogoImg
+                        name={logoMatch.name}
+                        file={logoMatch.file}
+                        size={26}
+                        isDark={isDark}
+                        invertInDark={logoMatch.invertInDark}
+                      />
+                    ) : (
+                      <DynamicIcon name={skill.icon} size={22} />
+                    )}
                   </div>
                   <div>
                     <div

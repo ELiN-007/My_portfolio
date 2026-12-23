@@ -49,6 +49,7 @@ export const portfolioData: PortfolioData = {
     { name: "HTML", category: "Frontend", icon: "code" },
     { name: "CSS", category: "Frontend", icon: "layout" },
     { name: "JavaScript", category: "Frontend", icon: "code" },
+    { name: "React.js", category: "Frontend", icon: "react" },
     { name: "Node.js", category: "Backend", icon: "server" },
     { name: "Express.js", category: "Backend", icon: "server" },
     { name: "Python", category: "Backend", icon: "terminal" },
