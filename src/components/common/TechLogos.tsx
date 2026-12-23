@@ -24,6 +24,7 @@ export const ALL_SKILL_LOGOS: TechLogoEntry[] = [
   { name: 'Microsoft Excel', file: 'excel.svg', invertInDark: false },
   { name: 'Microsoft Word', file: 'word.svg', invertInDark: false },
   { name: 'Microsoft PowerPoint', file: 'powerpoint.svg', invertInDark: false },
+  { name: 'Postman', file: 'postman.svg', invertInDark: false },
 ];
 
 interface TechLogoProps {

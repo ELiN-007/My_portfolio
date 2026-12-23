@@ -58,7 +58,8 @@ export const portfolioData: PortfolioData = {
     { name: "Microsoft Azure", category: "Cloud & DevOps", icon: "server" },
     { name: "Microsoft Excel", category: "Tools & Design", icon: "layout" },
     { name: "Microsoft Word", category: "Tools & Design", icon: "layout" },
-    { name: "Microsoft PowerPoint", category: "Tools & Design", icon: "layout" }
+    { name: "Microsoft PowerPoint", category: "Tools & Design", icon: "layout" },
+    { name: "Postman", category: "Tools & Design", icon: "server" }
   ],
   projects: [],
   experiences: [
