@@ -1,5 +1,6 @@
 import React from 'react';
 import { PortfolioData } from '../../types/portfolio';
+import './About.css';
 import {
   MapPinIcon,
   BriefcaseIcon,
@@ -64,67 +65,17 @@ const About: React.FC<AboutProps> = ({ isDark, data }) => {
         boxSizing: 'border-box',
       }}
     >
-      <style>{`
-        @media (max-width: 767px) {
-          .about-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 40px !important; }
-        }
-        @media (max-width: 480px) {
-          .about-highlights, .about-bring-grid { grid-template-columns: minmax(0, 1fr) !important; }
-        }
-      `}</style>
-      <div style={{ maxWidth: 1100, margin: '0 auto' }}>
-        {/* Two-column layout */}
+      <div style={{ maxWidth: 820, margin: '0 auto' }}>
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'minmax(0,1fr) minmax(0,1.4fr)',
-            gap: 64,
+            gridTemplateColumns: 'minmax(0, 1fr)',
+            gap: 40,
             alignItems: 'center',
           }}
           className="about-grid"
         >
-          {/* ── LEFT COLUMN ── */}
-          <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-            {/* Profile photo */}
-            <div
-              style={{
-                width: 240,
-                height: 240,
-                borderRadius: '50%',
-                position: 'relative',
-                boxShadow: `0 0 60px ${accent}44`,
-                flexShrink: 0,
-                padding: 5,
-                background: `linear-gradient(135deg, ${accent} 0%, ${accentCyan} 100%)`,
-              }}
-            >
-              <img
-                src={`${import.meta.env.BASE_URL}ya-fa-elin.png`}
-                alt={`${data.name} profile`}
-                style={{
-                  width: '100%',
-                  height: '100%',
-                  borderRadius: '50%',
-                  objectFit: 'cover',
-                  objectPosition: 'center 10%',
-                }}
-              />
-
-              {/* Ring decoration */}
-              <div
-                style={{
-                  position: 'absolute',
-                  inset: -8,
-                  borderRadius: '50%',
-                  border: `2px solid ${accent}66`,
-                  pointerEvents: 'none',
-                }}
-              />
-            </div>
-
-          </div>
-
-          {/* ── RIGHT COLUMN ── */}
+          {/* ── CONTENT ── */}
           <div>
             {/* Section header */}
             <div style={{ marginBottom: 24 }}>

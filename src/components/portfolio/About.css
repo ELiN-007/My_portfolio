@@ -1,0 +1,13 @@
+@media (max-width: 767px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 40px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-highlights,
+  .about-bring-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

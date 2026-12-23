@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { DynamicIcon, CheckCheckIcon } from '../common/Icons';
 import { PortfolioData, ServiceItem } from '../../types/portfolio';
+import './Services.css';
 
 interface ServicesProps {
   isDark: boolean;
@@ -158,16 +159,8 @@ const Services: React.FC<ServicesProps> = ({ isDark, services }) => {
     gap: '24px',
   };
 
-  // Responsive: inject a <style> for 1-col on mobile
-  const responsiveStyle = `
-    @media (max-width: 640px) {
-      .services-grid { grid-template-columns: 1fr !important; }
-    }
-  `;
-
   return (
     <section id="services" style={sectionStyle}>
-      <style>{responsiveStyle}</style>
       <div style={containerStyle}>
         <div style={headerStyle}>
           <span style={tagStyle}>Services</span>

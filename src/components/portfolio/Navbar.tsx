@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
+import './Navbar.css';
 import {
   SunIcon,
   MoonIcon,
@@ -297,21 +298,6 @@ const Navbar: React.FC<NavbarProps> = ({ isDark, onToggle }) => {
         </a>
       </div>
 
-      {/* Responsive overrides injected as a style tag */}
-      <style>{`
-        @media (min-width: 768px) {
-          .navbar-desktop-links { display: flex !important; }
-          .navbar-hamburger { display: none !important; }
-        }
-        @media (max-width: 767px) {
-          .navbar-desktop-links { display: none !important; }
-          .navbar-hamburger { display: flex !important; }
-          .navbar-hire-btn { display: none !important; }
-        }
-        .navbar-desktop-links a:hover {
-          opacity: 1 !important;
-        }
-      `}</style>
     </nav>
   );
 };

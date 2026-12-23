@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { PortfolioData, SkillItem } from '../../types/portfolio';
 import { DynamicIcon } from '../common/Icons';
+import './Skills.css';
 import { StarIcon } from '../common/Icons';
 
 interface SkillsProps {
@@ -46,14 +47,6 @@ const Skills: React.FC<SkillsProps> = ({ isDark, skills }) => {
         boxSizing: 'border-box',
       }}
     >
-      {/* Inject keyframes for progress bar animation */}
-      <style>{`
-        @keyframes skillCardIn {
-          from { opacity: 0; transform: translateY(16px); }
-          to   { opacity: 1; transform: translateY(0); }
-        }
-      `}</style>
-
       <div style={{ maxWidth: 1100, margin: '0 auto' }}>
         {/* Section header */}
         <div style={{ textAlign: 'center', marginBottom: 56 }}>

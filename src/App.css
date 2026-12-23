@@ -1,0 +1,44 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.app-root {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #0f0f1a;
+  --bg-secondary: #141428;
+  --bg-card: #1a1a2e;
+  --text-primary: #f0f0ff;
+  --text-secondary: #9999bb;
+  --text-muted: #6666aa;
+  --accent-primary: #6366f1;
+  --accent-secondary: #06b6d4;
+  --border-color: #2a2a4a;
+  --shadow: rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="light"] {
+  --bg-primary: #f8f9ff;
+  --bg-secondary: #eef0ff;
+  --bg-card: #ffffff;
+  --text-primary: #1a1a2e;
+  --text-secondary: #4a4a6a;
+  --text-muted: #8888aa;
+  --accent-primary: #4f46e5;
+  --accent-secondary: #0891b2;
+  --border-color: #d4d4f0;
+  --shadow: rgba(99, 102, 241, 0.1);
+}

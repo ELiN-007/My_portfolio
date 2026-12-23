@@ -8,6 +8,7 @@ import {
   MailIcon,
 } from '../common/Icons';
 import HeroAvatar from './HeroAvatar';
+import './Hero.css';
 
 interface HeroProps {
   isDark: boolean;
@@ -223,56 +224,6 @@ const Hero: React.FC<HeroProps> = ({ isDark, data, stats }) => {
 
   return (
     <>
-      <style>{`
-        @keyframes fadeSlideUp {
-          from { opacity: 0; transform: translateY(24px); }
-          to   { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeIn {
-          from { opacity: 0; }
-          to   { opacity: 1; }
-        }
-        @keyframes float {
-          0%, 100% { transform: translateY(0px); }
-          50%       { transform: translateY(-16px); }
-        }
-        @keyframes floatBadge {
-          0%, 100% { transform: translateY(0px); }
-          50%       { transform: translateY(-8px); }
-        }
-        @keyframes blink {
-          0%, 100% { opacity: 1; }
-          50%       { opacity: 0; }
-        }
-        @keyframes pulseGreen {
-          0%, 100% { transform: scale(1); opacity: 1; }
-          50%       { transform: scale(1.3); opacity: 0.7; }
-        }
-        .hero-primary-btn:hover {
-          transform: translateY(-2px);
-          box-shadow: 0 8px 25px rgba(99,102,241,0.45) !important;
-        }
-        .hero-outline-btn:hover {
-          border-color: #6366f1 !important;
-          background: rgba(99,102,241,0.08) !important;
-        }
-        .hero-social-link:hover {
-          transform: translateY(-3px);
-          border-color: #6366f1 !important;
-          color: #6366f1 !important;
-        }
-        @media (min-width: 900px) {
-          .hero-grid { grid-template-columns: 1fr 1fr !important; }
-        }
-        @media (max-width: 480px) {
-          .hero-stats-row { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem !important; }
-          .hero-stat-card { min-width: 0 !important; padding: 0.75rem 0.4rem !important; }
-          .hero-stat-value { font-size: clamp(1rem, 4.5vw, 1.25rem) !important; overflow-wrap: anywhere; }
-          .hero-stat-label { font-size: 0.65rem !important; }
-          .hero-stat-card:last-child { grid-column: 1 / -1; width: calc(50% - 0.25rem); justify-self: center; }
-        }
-      `}</style>
-
       <section id="home" style={sectionStyle}>
         {/* subtle bg blobs */}
         <div
