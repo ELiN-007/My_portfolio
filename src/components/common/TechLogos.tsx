@@ -1,12 +1,29 @@
 import React from 'react';
 
-export const CORE_TECH_LOGOS = [
+export interface TechLogoEntry {
+  name: string;
+  file: string;
+  invertInDark: boolean;
+}
+
+export const CORE_TECH_LOGOS: TechLogoEntry[] = [
   { name: 'HTML', file: 'html5.svg', invertInDark: false },
   { name: 'CSS', file: 'css3.svg', invertInDark: false },
   { name: 'JavaScript', file: 'javascript.svg', invertInDark: false },
   { name: 'Node.js', file: 'nodejs.svg', invertInDark: false },
   { name: 'Express.js', file: 'express.svg', invertInDark: true },
   { name: 'React.js', file: 'react.svg', invertInDark: false },
+];
+
+export const ALL_SKILL_LOGOS: TechLogoEntry[] = [
+  ...CORE_TECH_LOGOS,
+  { name: 'Python', file: 'python.svg', invertInDark: false },
+  { name: 'MySQL', file: 'mysql.svg', invertInDark: false },
+  { name: 'Linux', file: 'ubuntu.svg', invertInDark: false },
+  { name: 'Microsoft Azure', file: 'azure.svg', invertInDark: false },
+  { name: 'Microsoft Excel', file: 'excel.svg', invertInDark: false },
+  { name: 'Microsoft Word', file: 'word.svg', invertInDark: false },
+  { name: 'Microsoft PowerPoint', file: 'powerpoint.svg', invertInDark: false },
 ];
 
 interface TechLogoProps {

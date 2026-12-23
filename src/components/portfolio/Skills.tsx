@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { PortfolioData, SkillItem } from '../../types/portfolio';
 import { DynamicIcon } from '../common/Icons';
-import { CORE_TECH_LOGOS, TechLogoImg } from '../common/TechLogos';
+import { ALL_SKILL_LOGOS, CORE_TECH_LOGOS, TechLogoImg } from '../common/TechLogos';
 import './Skills.css';
 import { StarIcon } from '../common/Icons';
 
@@ -176,7 +176,7 @@ const Skills: React.FC<SkillsProps> = ({ isDark, skills }) => {
         >
           {filtered.map((skill, idx) => {
             const catColor = CATEGORY_COLORS[skill.category] ?? { bg: `${accent}20`, text: accent };
-            const logoMatch = CORE_TECH_LOGOS.find(
+            const logoMatch = ALL_SKILL_LOGOS.find(
               (t) => t.name.toLowerCase() === skill.name.toLowerCase()
             );
             return (
